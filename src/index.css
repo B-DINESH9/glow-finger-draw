@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-slate-950 text-white overflow-hidden select-none;
+  margin: 0;
+}
