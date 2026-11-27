@@ -144,12 +144,6 @@ The gesture detection algorithm checks if each finger is "up" by comparing the Y
 
 ---
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
 ## 🙌 Author
 
 **Dinesh B** — [@B-DINESH9](https://github.com/B-DINESH9)
